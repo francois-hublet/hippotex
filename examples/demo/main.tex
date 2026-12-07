@@ -1,0 +1,72 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=1.1in]{geometry}
+
+\title{On the Buoyancy of Hippopotami}
+\author{A.~Hippo}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Hippos cant really swim, they mostly walk on the bottom of rivers. In this paper we
+looks at why that is and what it means for the hippo.
+Note that hippos are great animals in general.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:intro}
+The common hippopotamus (\emph{Hippopotamus amphibius}) spends up to sixteen hours a
+day submerged~\cite{eltringham1999}. Its density $\rho_h$ is slightly larger than the
+density of water $\rho_w$, so that
+\begin{equation}
+  \label{eq:buoy}
+  F = (\rho_h - \rho_w)\, V g > 0 .
+\end{equation}
+As we will see in Section~\ref{sec:model}, Equation~\eqref{eq:buoy} explains a lot.
+
+\section{A simple model}
+\label{sec:model}
+% TODO: add drag
+We model the hippo as a cylinder of volume $V$ and mass $m = \rho_h V$. Newton's
+second law gives $m\ddot{x} = -F$, and the hippo sinks gently to the river bed,
+where it walks at about $8\,\mathrm{km/h}$.
+Since $F$ is small compared to the hippo's weight $mg$, the net downward
+acceleration $\ddot{x} = -(1 - \rho_w/\rho_h)\, g$ is only a small fraction of $g$.
+Neglecting drag for now, this explains why the descent looks so effortless.
+
+\section{Hippo in Shakespearian style}
+
+\begin{verse}
+Shall I compare thee to a summer's stream?\\
+Thou art more weighty and more stout of limb;\\
+Thou sink'st where lighter beasts would float and gleam,\\
+For thou art dense, and canst not truly swim.
+
+When down upon the silty river bed\\
+Thou strid'st, sixteen long hours beneath the tide,\\
+No law of Newton fills thy heart with dread,\\
+For gentle sinking is thy daily ride.
+
+O mighty beast, whose density exceeds\\
+The water's own by but a modest share,\\
+Thou need'st no fin nor float to serve thy needs,\\
+But walk'st the deep as others walk on air.
+
+So long as rivers run and hippos tread,\\
+So long lives this, and thou upon thy bed.
+\end{verse}
+
+
+\section*{acknowledgements}
+
+the author is very, very, deeply grateful to their pet hippos, whose tireless
+demonstrations of negative buoyancy in the backyard pond inspired this work,
+and whose patience during countless density measurements was nothing short
+of heroic. Any errors that remain are entirely the author's own; the hippos
+merely sank as predicted.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}

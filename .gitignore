@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# hippotex project data (journal, build output, sessions, caches)
+.hippotex/
+
+# LaTeX build products
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+examples/**/*.pdf
+
+# editors / OS
+*~
+.#*
+.DS_Store
