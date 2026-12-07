@@ -2,6 +2,7 @@
 name = "hippotex"
 version = "0.1.0"
 description = "A minimalist LaTeX editor with an LLM co-author and provenance-tracking history"
+license = { text = "MIT" }
 requires-python = ">=3.10"
 dependencies = ["PySide6>=6.6", "pyte>=0.8", "keyring>=24"]
 

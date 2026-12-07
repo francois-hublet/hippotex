@@ -224,3 +224,8 @@ The engine is in `% !TEX program = xelatex|lualatex`. A sub-file can point to th
 ```bash
 .venv/bin/python -m pytest tests
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE). The AI-text detector re-implements the score of
+[Binoculars](https://github.com/ahans30/Binoculars) (BSD-3-Clause).
